@@ -12,6 +12,10 @@ public class SimpleCalculatorTest {
 		assertEquals(calc.add(1, 1), 2);
 	}
 	
+	public int minus(int a, int b) {
+	    return a - b;
+	}
+	
 	@Test
 	public void testMinus() {
 	    SimpleCalculator calc = new SimpleCalculator();
